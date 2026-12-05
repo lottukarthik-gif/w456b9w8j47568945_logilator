@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logilator | Futures position calculator for Bybit</title>
+<meta name="description" content="Logilator sizes every Bybit USDT futures trade from your risk, shows the fee-adjusted outcome, places the order from your own PC and journals every trade. Includes Logic AI.">
+<meta name="theme-color" content="#050505">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Logilator">
+<meta property="og:title" content="Logilator | Futures position calculator for Bybit">
+<meta property="og:description" content="Logilator sizes every Bybit USDT futures trade from your risk, shows the fee-adjusted outcome, places the order from your own PC and journals every trade. Includes Logic AI.">
+<meta property="og:url" content="https://www.logicft.in/">
+<link rel="canonical" href="https://www.logicft.in/">
+<meta property="og:image" content="https://www.logicft.in/assets/og.jpg?v=4">
+<meta property="og:image:secure_url" content="https://www.logicft.in/assets/og.jpg?v=4">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Logilator: futures position calculator for Bybit">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Logilator | Futures position calculator for Bybit">
+<meta name="twitter:description" content="Logilator sizes every Bybit USDT futures trade from your risk, shows the fee-adjusted outcome, places the order from your own PC and journals every trade. Includes Logic AI.">
+<meta name="twitter:image" content="https://www.logicft.in/assets/og.jpg?v=4">
+<meta name="twitter:image:alt" content="Logilator: futures position calculator for Bybit">
+<meta name="twitter:site" content="@itsmelogith">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Logilator home"><img src="/assets/logo.png" width="30" height="30" alt=""><b>Logilator</b><span class="ver" data-version>v15.5</span></a>
+    <nav class="main" id="mainNav" aria-label="Main"><a href="#calculator">Calculator</a><a href="#journal">Journal</a><a href="#logic-ai">Logic AI</a><a href="#safeguards">Safeguards</a><a href="setup.html">Setup guide</a><a href="#get">Pricing</a><a href="#faq">FAQ</a><a href="about.html">About</a></nav>
+    <div class="right">
+      <a class="btn solid" data-buy href="buy.html">Get Logilator</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="mainNav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero" id="top">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <h1><span class="l1">Trading</span><br><span class="l1">is fast.</span><br><span class="l2">Be faster.</span></h1>
+      <p class="lede">Logilator turns your entry, stop loss and risk into an exact position size in seconds, so your limit order is in before price gets there. Fees included, placed from your own PC, every trade journaled.</p>
+      <div class="cta">
+        <a class="btn solid lg" data-buy href="buy.html">Get Logilator <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn lg" href="#demo">Watch the 30-second demo</a>
+      </div>
+      <ul class="trio"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></svg><span><b>Calculator</b>Size, leverage and fees</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 13h6"/></svg><span><b>Journal</b>Every trade logged</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16v4M17 18h4"/></svg><span><b>Logic AI</b>Reads your chart</span></li></ul>
+    </div>
+    <figure class="hero-frame" id="heroPic"><span class="k tl"></span><span class="k tr"></span><span class="k bl"></span><span class="k br"></span><img src="assets/hero.webp" width="1280" height="720" fetchpriority="high" alt="Logilator's trade journal behind the words Calculate it. Today."></figure>
+  </div>
+  <div class="oline" aria-hidden="true"><span>ENTRY</span></div>
+</div>
+
+<div class="facts">
+  <div class="wrap">
+    <div class="fact"><b>LOCAL</b><span>Runs on your PC, not a server</span></div>
+    <div class="fact"><b>YOUR KEYS</b><span>Stored in a file you control</span></div>
+    <div class="fact"><b>CONFIRMED</b><span>Review window before every order</span></div>
+    <div class="fact"><b>TESTABLE</b><span>Demo, testnet and dry-run modes</span></div>
+  </div>
+</div>
+
+<section class="manifesto" id="why">
+  <div class="wrap">
+    <span class="label">Why it exists</span>
+    <p class="mani" id="mani">The price doesn't wait for your calculator. Every minute spent working out position size is a minute the level might be gone. Logilator does that part in seconds, so your limit order is already sitting there when price arrives.</p>
+  </div>
+</section>
+
+<section id="demo">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="label">See it work</span>
+      <h2>From levels to a journaled trade, <em>in half a minute.</em></h2>
+      <p>Enter your risk and levels, review the order, and see how the journal and settings look. Recorded on a Bybit demo account with sample data.</p>
+    </div>
+    <div class="video rv">
+      <video id="demoVid" controls preload="metadata" playsinline muted poster="assets/poster.webp" aria-label="Logilator demo: calculating a trade, reviewing the order, the trade journal and settings">
+        <source src="assets/demo.mp4" type="video/mp4">
+        <source src="assets/demo.webm" type="video/webm">
+        Your browser can't play this video. <a href="assets/demo.mp4">Download it</a>.
+      </video>
+      <p class="vid-err" id="vidErr" hidden>The video couldn't be played in this browser. <a href="assets/demo.mp4" download>Download the demo (MP4)</a> or open it in Chrome, Edge or Firefox.</p>
+      <div class="cap"><span>Demo account &middot; sample data &middot; no real orders</span><span>0:30 &middot; no sound</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="tour" class="tour">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="label">What is inside</span>
+      <h2>Four screens. <em>One goal: get your order in first.</em></h2>
+    </div>
+    <div class="tour-grid">
+      <div class="tour-steps">
+
+        <article class="tstep on" id="calculator" data-t="Calculator">
+          <span class="num">01</span>
+          <h3>The maths you do before every trade. Done for you.</h3>
+          <p>Position size is your risk amount divided by the distance to your stop. Logilator does that, then keeps going: leverage, fees, reward-to-risk and what you actually keep.</p>
+          <ul class="ticks">
+            <li>Size in coins and USDT from your balance and risk percentage</li>
+            <li>The lowest leverage that can afford the position, checked against liquidation</li>
+            <li>Net profit and net loss after fees, not the flattering gross figure</li>
+            <li>Limit entry with stop loss and take profit attached. Edit or cancel from the same screen</li>
+          </ul>
+          <figure class="mshot shot"><img src="assets/calc-1x.webp" srcset="assets/calc-1x.webp 1200w, assets/calc-2x.webp 2160w" sizes="100vw" width="1200" height="750" alt="Logilator calculator with a long ETHUSDT trade: 1% risk gives a 2.3454 ETH position, 1 to 2 reward to risk, with net profit and loss after fees"></figure>
+        </article>
+
+        <article class="tstep" id="journal" data-t="Journal">
+          <span class="num">02</span>
+          <h3>Every trade gets written down. By itself.</h3>
+          <p>When a trade closes it lands in your journal with the plan you reviewed next to what actually happened. Then you add what you learned.</p>
+          <ul class="ticks">
+            <li>Plan vs result: planned entry, stop and risk beside the real fill, fees and R multiple</li>
+            <li>Win, breakeven and loss rate, average leverage, risk and reward-to-risk, total fees</li>
+            <li>Notes, tags and a star rating. Fix a wrongly marked breakeven with one click</li>
+            <li>One file on your computer. Never uploaded. Export everything to CSV</li>
+          </ul>
+          <figure class="mshot shot"><img src="assets/journal-1x.webp" srcset="assets/journal-1x.webp 1200w, assets/journal-2x.webp 2160w" sizes="100vw" width="1200" height="750" alt="Logilator trade journal with sample trades, win rate, breakeven rate, loss rate and a trade detail panel"></figure>
+        </article>
+
+        <article class="tstep" id="logic-ai" data-t="Logic AI">
+          <span class="num">03</span>
+          <h3>Tell it the trade. Or show it a screenshot.</h3>
+          <p>A chat page built into Logilator, powered by OpenRouter. Type what you want, or paste a screenshot of your long/short tool and it reads the levels off the price axis.</p>
+          <ul class="ticks">
+            <li>Reads entry, stop loss and take profit from a chart screenshot, then waits for your click</li>
+            <li>Opens the order review for you. You press the final confirm</li>
+            <li>Free models by default, any OpenRouter model if you choose</li>
+          </ul>
+          <p class="note">Accuracy depends on the model. Free vision models read price labels less reliably than paid ones, so compare the result with your chart before applying.</p>
+          <figure class="mshot shot"><img src="assets/ai-1x.webp" srcset="assets/ai-1x.webp 1200w, assets/ai-2x.webp 2160w" sizes="100vw" width="1200" height="750" alt="Logic AI reading entry, stop loss and take profit from a pasted chart screenshot"></figure>
+        </article>
+
+        <article class="tstep" id="custom" data-t="Settings">
+          <span class="num">04</span>
+          <h3>Make it look like yours.</h3>
+          <p>Open Settings from the gear and make it yours. Preferences stay on your computer and never change how orders are placed or checked.</p>
+          <ul class="ticks">
+            <li>Accent colour presets, or pick any colour you like</li>
+            <li>Profit and loss colours, including a colour-blind friendly blue and orange</li>
+            <li>Compact, default or large interface, and a breakeven threshold for the journal</li>
+            <li>Tab cycles Calculator, Logic AI and Journal. &ldquo;/&rdquo; jumps to the AI chat</li>
+          </ul>
+          <figure class="mshot shot port"><img src="assets/settings-panel.webp" width="660" height="1080" alt="Logilator settings panel with accent colour, profit and loss colours, interface size, breakeven threshold and keyboard shortcut options"></figure>
+        </article>
+
+      </div>
+      <div class="tour-stage" aria-label="Screenshots that follow your scroll">
+        <div class="frame tv" id="tv">
+          <div class="top"><span class="ts">Calculator</span></div>
+          <div class="tv-body">
+            <div class="tl on"><img src="assets/calc-1x.webp" srcset="assets/calc-1x.webp 1200w, assets/calc-2x.webp 2160w" sizes="(min-width:1100px) 700px, 60vw" width="1200" height="750" alt="Logilator calculator with a long ETHUSDT trade: 1% risk gives a 2.3454 ETH position, 1 to 2 reward to risk, with net profit and loss after fees"></div>
+            <div class="tl"><img src="assets/journal-1x.webp" srcset="assets/journal-1x.webp 1200w, assets/journal-2x.webp 2160w" sizes="(min-width:1100px) 700px, 60vw" width="1200" height="750" alt="Logilator trade journal with sample trades, win rate, breakeven rate, loss rate and a trade detail panel"></div>
+            <div class="tl"><img src="assets/ai-1x.webp" srcset="assets/ai-1x.webp 1200w, assets/ai-2x.webp 2160w" sizes="(min-width:1100px) 700px, 60vw" width="1200" height="750" alt="Logic AI reading entry, stop loss and take profit from a pasted chart screenshot"></div>
+            <div class="tl port"><img src="assets/settings-panel.webp" width="660" height="1080" alt="Logilator settings panel with accent colour, profit and loss colours, interface size, breakeven threshold and keyboard shortcut options"></div>
+          </div>
+        </div>
+        <div class="tv-nav" id="tvNav"><b id="tvN">01</b><span>/ 04</span><em id="tvT">Calculator</em><div class="segs"><button type="button" aria-label="Calculator"></button><button type="button" aria-label="Journal"></button><button type="button" aria-label="Logic AI"></button><button type="button" aria-label="Settings"></button></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reel" class="reel">
+  <div class="reel-pin">
+    <div class="wrap reel-head"><span class="label">What it does</span><h2>Five things. <em>Zero spreadsheets.</em></h2></div>
+    <div class="reel-track" id="reelTrack"><article class="rc"><div class="art"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" fill="none" aria-hidden="true"><path d="M0 30H400" stroke="#1d1d21"/><path d="M0 60H400" stroke="#1d1d21"/><path d="M0 90H400" stroke="#1d1d21"/><path d="M0 120H400" stroke="#1d1d21"/><path d="M70 38H330" stroke="#d9d9de" stroke-width="1.2"/><path d="M70 108H330" stroke="#f5661c" stroke-width="1.2" stroke-dasharray="4 5"/>
+<path d="M300 38V108" stroke="#34343a"/><path d="M295 38h10M295 108h10" stroke="#34343a"/>
+<rect x="110" y="48" width="120" height="50" rx="3" fill="#f5661c" fill-opacity=".12" stroke="#f5661c"/><path d="M110 73H230" stroke="#f5661c" stroke-opacity=".5" stroke-dasharray="2 4"/>
+<circle cx="70" cy="38" r="3.5" fill="#d9d9de"/><circle cx="70" cy="108" r="3.5" fill="#f5661c"/>
+<text x="338" y="42" fill="#34343a" font-family="monospace" font-size="9">ENTRY</text><text x="338" y="112" fill="#f5661c" font-family="monospace" font-size="9">STOP</text></svg></div><span class="rn">01</span><h3>Risk-based sizing</h3><p>Tell it your risk, get the size. In coins and in USDT.</p></article><article class="rc"><div class="art"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" fill="none" aria-hidden="true"><path d="M60 78H340" stroke="#34343a"/><path d="M60 78v14" stroke="#34343a"/><path d="M88 78v8" stroke="#34343a"/><path d="M116 78v8" stroke="#34343a"/><path d="M144 78v8" stroke="#34343a"/><path d="M172 78v8" stroke="#34343a"/><path d="M200 78v14" stroke="#34343a"/><path d="M228 78v8" stroke="#34343a"/><path d="M256 78v8" stroke="#34343a"/><path d="M284 78v8" stroke="#34343a"/><path d="M312 78v8" stroke="#34343a"/><path d="M340 78v14" stroke="#34343a"/>
+<rect x="300" y="46" width="40" height="46" fill="#f5661c" fill-opacity=".08"/><path d="M300 40V100" stroke="#f5661c" stroke-width="1.2" stroke-dasharray="3 4"/>
+<path d="M300 46l40 46M320 46l20 24M300 66l22 26" stroke="#f5661c" stroke-opacity=".35"/>
+<circle cx="116" cy="78" r="6" fill="#f5661c"/><circle cx="116" cy="78" r="12" stroke="#f5661c" stroke-opacity=".35"/>
+<text x="106" y="116" fill="#d9d9de" font-family="monospace" font-size="9">2x</text><text x="288" y="116" fill="#f5661c" font-family="monospace" font-size="9">LIQ</text></svg></div><span class="rn">02</span><h3>Leverage and liquidation</h3><p>Finds the lowest leverage that works and checks it against liquidation.</p></article><article class="rc"><div class="art"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" fill="none" aria-hidden="true"><path d="M60 112H340" stroke="#34343a"/>
+<rect x="100" y="34" width="70" height="78" rx="2" stroke="#34343a"/><rect x="230" y="50" width="70" height="62" rx="2" fill="#f5661c"/>
+<path d="M230 34H300V50H230Z" stroke="#f5661c" stroke-dasharray="3 4"/><path d="M170 34H230" stroke="#34343a" stroke-dasharray="2 4"/>
+<text x="112" y="126" fill="#34343a" font-family="monospace" font-size="9">GROSS</text><text x="248" y="126" fill="#f5661c" font-family="monospace" font-size="9">YOU KEEP</text></svg></div><span class="rn">03</span><h3>Fees included</h3><p>Fees counted on both outcomes, so you see what you really keep.</p></article><article class="rc"><div class="art"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" fill="none" aria-hidden="true"><path d="M0 30H400" stroke="#1d1d21"/><path d="M0 60H400" stroke="#1d1d21"/><path d="M0 90H400" stroke="#1d1d21"/><path d="M0 120H400" stroke="#1d1d21"/><path d="M50 40H350" stroke="#0ecb81" stroke-opacity=".8" stroke-dasharray="5 5"/><path d="M50 75H350" stroke="#d9d9de" stroke-width="1.2"/><path d="M50 112H350" stroke="#f5661c" stroke-dasharray="5 5"/>
+<rect x="268" y="31" width="56" height="18" rx="2" fill="#050505" stroke="#0ecb81" stroke-opacity=".8"/><text x="278" y="43" fill="#0ecb81" font-family="monospace" font-size="9">TP</text>
+<rect x="268" y="66" width="56" height="18" rx="2" fill="#050505" stroke="#d9d9de"/><text x="278" y="78" fill="#d9d9de" font-family="monospace" font-size="9">LIMIT</text>
+<rect x="268" y="103" width="56" height="18" rx="2" fill="#050505" stroke="#f5661c"/><text x="278" y="115" fill="#f5661c" font-family="monospace" font-size="9">SL</text>
+<path d="M120 75l0 0" /><path d="M150 52l22 22-8 1 5 11-4 2-5-11-7 5z" fill="#d9d9de"/></svg></div><span class="rn">04</span><h3>Place, edit, cancel</h3><p>Limit entry, stop loss and take profit in one go. Edit or cancel from the same screen.</p></article><article class="rc"><div class="art"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" fill="none" aria-hidden="true"><path d="M0 30H400" stroke="#1d1d21"/><path d="M0 60H400" stroke="#1d1d21"/><path d="M0 90H400" stroke="#1d1d21"/><path d="M0 120H400" stroke="#1d1d21"/><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5661c" stop-opacity=".28"/><stop offset="1" stop-color="#f5661c" stop-opacity="0"/></linearGradient></defs>
+<path d="M30 112L70 104L100 108L140 86L170 92L205 66L240 74L275 48L310 56L350 34V150H30Z" fill="url(#lg)"/>
+<path d="M30 112L70 104L100 108L140 86L170 92L205 66L240 74L275 48L310 56L350 34" stroke="#f5661c" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="350" cy="34" r="4" fill="#f5661c"/><circle cx="350" cy="34" r="10" stroke="#f5661c" stroke-opacity=".35"/>
+<text x="296" y="26" fill="#0ecb81" font-family="monospace" font-size="10">+ 18.40</text></svg></div><span class="rn">05</span><h3>Live positions</h3><p>Open positions with live profit and loss. Close part or all at market.</p></article><div class="rc end"><h3>Want it?</h3><p>One payment. It is yours.</p><a class="btn solid" data-buy href="buy.html">Get Logilator <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+    <div class="wrap"><div class="reel-bar"><i id="reelBar"></i></div></div>
+  </div>
+</section>
+
+<section id="maths">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="label">Do not trust me</span>
+      <h2>Check the numbers. <em>Go on.</em></h2>
+      <p>A real example you can verify with a pen.</p>
+    </div>
+    <div class="cols">
+      <div class="ledger rv">
+        <div class="hd"><span>Worked example</span><span>ETHUSDT &middot; Long</span></div>
+        <dl>
+          <dt>Balance</dt><dd>1,000.00 USDT</dd>
+          <dt>Risk</dt><dd>1% = 10.00 USDT</dd>
+          <dt>Entry / Stop / Target</dt><dd>2000 / 1900 / 2200</dd>
+          <dt class="k">Position size</dt><dd class="k">0.1000 ETH</dd>
+          <dt class="k">Notional</dt><dd class="k">200.00 USDT</dd>
+          <dt>Minimum leverage</dt><dd>1x</dd>
+          <dt>Reward : risk</dt><dd>1 : 2.00</dd>
+          <dt>Net profit after fees</dt><dd class="pos">+19.84 USDT</dd>
+          <dt>Net loss after fees</dt><dd class="neg">&minus;10.14 USDT</dd>
+        </dl>
+        <div class="ft">Size = risk &divide; |entry &minus; stop| = 10 &divide; 100 = <code>0.1</code> ETH. Fees: 0.02% maker on entry and take profit, 0.055% taker when the stop is hit. Sample inputs; edit the fee rates in your settings if you have a VIP tier.</div>
+      </div>
+      <div class="formula rv">
+        <span class="label">The only formula that matters</span>
+        <p class="big">size = risk <i>&divide;</i> distance to stop</p>
+        <p>Everything else, leverage, fees, targets, is built on that one line. Logilator just never gets it wrong at 3am.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="label">Setup</span>
+      <h2>From download to first order <em>in minutes.</em></h2>
+    </div>
+    <div class="steps rv">
+      <div class="step"><span class="n">STEP 01</span><h3>Unzip and start</h3><p>Extract the folder anywhere on a Windows PC with Node.js installed, then double-click the start file.</p></div>
+      <div class="step"><span class="n">STEP 02</span><h3>Add your own keys</h3><p>Paste your Bybit API key into the settings file. Add an OpenRouter key for Logic AI. Begin on demo or testnet.</p></div>
+      <div class="step"><span class="n">STEP 03</span><h3>Calculate and confirm</h3><p>Enter your levels, read the order review, confirm. The order goes from your PC straight to Bybit.</p></div>
+    </div>
+    <p style="margin-top:34px"><a class="btn" href="setup.html">Read the full setup guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  </div>
+</section>
+
+<section id="safeguards">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="label">Safeguards</span>
+      <h2>It can place orders, <em>so it is careful.</em></h2>
+    </div>
+    <div class="panel rv">
+      <div class="g">
+        <div>
+          <div class="it"><b>Keys stay local</b><span>Your Bybit keys live in a file on your PC. They are never sent to a website or shown to the AI.</span></div>
+          <div class="it"><b>Nothing sends itself</b><span>Every order opens a review window first. Nothing reaches Bybit until you confirm.</span></div>
+          <div class="it"><b>Local only</b><span>The server accepts requests from your own computer and rejects everything else.</span></div>
+        </div>
+        <div>
+          <div class="it"><b>Checks before orders</b><span>Balance, stop-loss side, isolated margin and an optional daily loss limit and maximum risk per trade that you set.</span></div>
+          <div class="it"><b>Live mode is loud</b><span>Live trading carries a clear warning, and dry-run mode simulates orders without sending them.</span></div>
+          <div class="it"><b>AI has limits</b><span>Logic AI cannot place an order on its own, close positions or see your keys.</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:18px">We recommend a Bybit API key with trading permission only, never withdrawal, restricted to your IP address where possible. The <a href="setup.html#api-key" style="border-bottom:1px solid var(--line-hover)">setup guide</a> shows how.</p>
+  </div>
+</section>
+
+<section id="compat">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="label">Will it run?</span>
+      <h2>Runs on this. <em>Not on that.</em></h2>
+      <p>Clear limits up front, so you know before you buy.</p>
+    </div>
+    <div class="tbl rv">
+      <table>
+        <tr><th>Item</th><th>Support</th></tr>
+        <tr><td>Exchange</td><td><span class="yes">Bybit</span> (live, Demo Trading and testnet). Other exchanges are not supported.</td></tr>
+        <tr><td>Markets</td><td><span class="yes">USDT perpetuals:</span> ETHUSDT, BTCUSDT and SOLUSDT.</td></tr>
+        <tr><td>Computer</td><td><span class="yes">Windows 10 and 11</span>, with Node.js installed. Built and tested on Windows 11. macOS and Linux are not tested or supported.</td></tr>
+        <tr><td>Account setup</td><td>Isolated margin and one-way position mode. The app checks both and refuses to trade otherwise.</td></tr>
+        <tr><td>Logic AI</td><td>Optional. Needs your own OpenRouter key. Free models have daily limits.</td></tr>
+        <tr><td>Internet</td><td>Needed to reach Bybit (and OpenRouter if you use the AI). The calculator itself runs on your PC.</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="get">
+  <div class="wrap get">
+    <div class="rv">
+      <span class="label" style="display:block;margin-bottom:22px">Get Logilator</span>
+      <h2>Buy once. <em>Run it yourself.</em></h2>
+      <p style="margin-top:22px;color:var(--text2);font-size:16.5px;line-height:1.75;max-width:460px">One payment, no subscription. It runs on your computer and uses your own accounts.</p>
+    </div>
+    <div class="offer rv">
+      <div class="nm">Logilator <span data-version>v15.5</span></div>
+      <div class="pr" id="priceAmt">Contact for price</div>
+      <div class="pn" id="priceNote"></div>
+      <ul>
+        <li>Calculator for ETH, BTC and SOL USDT perpetuals</li>
+        <li>Order placement, editing, cancelling and live positions</li>
+        <li>Automatic trade journal with statistics</li>
+        <li>Logic AI with chart screenshot reading</li>
+        <li>Customisable colours and settings</li>
+        <li>Setup guide and help from the developer</li>
+      </ul>
+      <a class="btn solid lg" id="buyBtn" data-buy href="buy.html">Buy with USDT</a>
+      <p class="guar"><b style="color:var(--text);font-weight:500">7-day refund.</b> If you can't get Logilator running on your setup, you'll get your money back. See the <a href="terms.html#refunds" style="border-bottom:1px solid var(--line-hover)">terms</a>.</p>
+      <p class="paynote">You pay in USDT on the Tron network (TRC20). The download is sent once your payment is confirmed. <a href="buy.html">How paying works</a></p>
+      <p class="req">Requires Windows, Node.js, and your own Bybit account and API key. OpenRouter key optional.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="head rv"><span class="label">Questions</span><h2>Questions people ask.</h2></div>
+    <div class="faq rv">
+      <details><summary>How do I pay, and when do I get it?</summary><p>Payment is in USDT on the Tron (TRC20) network. The <a href="buy.html" style="border-bottom:1px solid var(--line-hover)">payment page</a> shows the amount and address. Send the exact amount, then message the transaction ID by email or on X. After the payment is checked on the blockchain, the download link is sent to you, usually within 24 hours.</p></details>
+      <details><summary>Will this make me profitable?</summary><p>No tool can promise that. Logilator helps you size positions and manage risk consistently, and the journal helps you see what is and isn't working. Results depend on your strategy, discipline and the market.</p></details>
+      <details><summary>Is my Bybit API key safe?</summary><p>It is stored in a file on your own computer and used only by the app running there. It is never uploaded or shown to the AI. Create a key with trading permission only, never withdrawals, and restrict it to your IP address where you can.</p></details>
+      <details><summary>Do I need to know how to code?</summary><p>No. Install Node.js once, unzip the folder, paste your keys into the settings file and double-click the start file. The <a href="setup.html" style="border-bottom:1px solid var(--line-hover)">setup guide</a> walks through every step.</p></details>
+      <details><summary>Can I try it without risking real money?</summary><p>Yes. Logilator works with Bybit Demo Trading and the Bybit testnet, and it has a dry-run mode that checks everything and shows the order without sending it. Start there.</p></details>
+      <details><summary>Where is my trade journal stored?</summary><p>In a single file on your own computer, next to the app. Nothing is uploaded. Trades are kept until you delete them, and you can export them to CSV at any time.</p></details>
+      <details><summary>What does Logic AI cost?</summary><p>You bring your own OpenRouter key. Free models cost nothing but have daily limits. Paid models and the Auto router bill your own OpenRouter credits, and the app asks before using them.</p></details>
+      <details><summary>How accurate is the screenshot reading?</summary><p>It depends on the model. Stronger models read price labels more reliably than free ones. The levels are shown first and only applied when you click, so you can check them against your chart.</p></details>
+      <details><summary>Which markets and computers are supported?</summary><p>Bybit USDT perpetuals ETHUSDT, BTCUSDT and SOLUSDT, on live accounts as well as Bybit demo trading and testnet. It is built and tested on Windows 10 and 11. Other operating systems are not supported.</p></details>
+      <details><summary>What if Bybit changes something?</summary><p>Bybit can change its systems, and I can't control that. If something stops working because of a change on Bybit's side, tell me and I'll look into it. See the <a href="terms.html" style="border-bottom:1px solid var(--line-hover)">terms</a> for what is and isn't covered.</p></details>
+      <details><summary>Can I use it on more than one computer, or share it?</summary><p>The licence is for your own personal use. Please don't share, resell or redistribute it. Details are in the <a href="terms.html#licence" style="border-bottom:1px solid var(--line-hover)">terms</a>.</p></details>
+      <details><summary>How do I get help?</summary><p>Message @itsmelogith on X, or visit the <a href="support.html" style="border-bottom:1px solid var(--line-hover)">support page</a>, and you will get help with setup.</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="final">
+  <div class="wrap">
+    <h2>Calculate it. <em>Today.</em></h2>
+    <p>Start on a demo account, check every number, and move to live only when you are ready.</p>
+    <div class="cta"><a class="btn solid lg" data-buy href="buy.html">Get Logilator <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn lg" href="setup.html">Read the setup guide</a></div>
+  </div>
+</div>
+
+</main>
+<div class="risk">
+  <div class="wrap">
+    <p><b>Risk warning.</b> Trading crypto futures carries a high level of risk and can result in the loss of your entire deposit. Leverage magnifies both gains and losses. Only trade with money you can afford to lose.</p>
+    <p><b>Not financial advice.</b> Logilator is a calculation and order-entry tool. Nothing in the software, the AI assistant or on this website is financial, investment or trading advice. AI output can be wrong; verify every number before you trade. You are solely responsible for your trading decisions and for orders placed with your API keys.</p>
+    <p><b>Speed is not a guarantee.</b> Logilator helps you calculate and send an order quickly, but it cannot make a market wait for you. A limit order may not fill, may fill only in part, or may fill at a different time than you expect, and the price can reach your level before your order is placed. Fast trading increases risk. Never rush a trade, and always check the numbers in the review window.</p>
+    <p>Logilator is an independent product, not affiliated with, endorsed by or sponsored by Bybit or OpenRouter. All trademarks belong to their owners. Screenshots and the demo video use sample data on a demo account.</p>
+  </div>
+</div>
+<footer class="big">
+  <div class="wrap">
+    <div class="cols4">
+      <div>
+        <a class="brand" href="index.html" aria-label="Logilator home"><img src="assets/logo.png" width="30" height="30" alt=""><b>Logilator</b></a>
+        <p class="about">A futures position calculator for Bybit that sizes every trade from your risk, places the order from your own PC and journals the result.</p>
+      </div>
+      <div><h4>Product</h4><ul>
+        <li><a href="index.html#calculator">Calculator</a></li><li><a href="index.html#journal">Journal</a></li><li><a href="index.html#logic-ai">Logic AI</a></li><li><a href="index.html#get">Pricing</a></li><li><a href="buy.html">Buy with USDT</a></li><li><a href="index.html#faq">FAQ</a></li></ul></div>
+      <div><h4>Resources</h4><ul>
+        <li><a href="setup.html">Setup guide</a></li><li><a href="changelog.html">Changelog</a></li><li><a href="about.html">About</a></li><li><a href="support.html">Support</a></li></ul></div>
+      <div><h4>Legal</h4><ul>
+        <li><a href="terms.html">Terms of sale and use</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="risk.html">Risk disclosure</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <span>&copy; 2026 Logilator. Made with love, @itsmelogith</span>
+      <span style="display:flex;gap:22px"><a href="https://x.com/itsmelogith" target="_blank" rel="noopener">X</a><a href="https://youtube.com/@itsmelogith" target="_blank" rel="noopener">YouTube</a><a href="https://www.logicft.in" target="_blank" rel="noopener">logicft.in</a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/config.js"></script>
+<script src="/assets/site.js"></script>
+</body>
+</html>
